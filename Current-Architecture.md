@@ -1,10 +1,10 @@
 ![graph](https://github.com/jessewang-arvatosystems/cdktf-aws-terraform-github-actions-demo/blob/main/graph.svg)
-**Terraform Resource List**
+## Terraform Resource List
 ```
 aws_subnet.vpc-demo_subnet_9E5EBFD2
 aws_vpc.vpc-demo_vpc_1038F0A3
 ```
-**Terraform Resources**
+## Terraform Resources
 ```
 # aws_subnet.vpc-demo_subnet_9E5EBFD2:
 resource "aws_subnet" "vpc-demo_subnet_9E5EBFD2" {
