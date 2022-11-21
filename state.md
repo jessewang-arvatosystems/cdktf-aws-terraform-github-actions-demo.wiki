@@ -1,3 +1,4 @@
+![graph](https://github.com/jessewang-arvatosystems/cdktf-aws-terraform-github-actions-demo/blob/main/graph.svg)
 ```
 aws_subnet.vpc-demo_subnet_9E5EBFD2
 aws_vpc.vpc-demo_vpc_1038F0A3
