@@ -1,5 +1,3 @@
-## Terraform Graph
-![graph](https://github.com/jessewang-arvatosystems/cdktf-aws-terraform-github-actions-demo/blob/main/graph.svg)
 ## Terraform Resource List
 ```
 aws_subnet.vpc-demo_subnet_9E5EBFD2
