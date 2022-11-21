@@ -1,1 +1,1 @@
-![image](../blob/master/graph.png?raw=true)
+![image](../blob/master/graph.svg?raw=true)
