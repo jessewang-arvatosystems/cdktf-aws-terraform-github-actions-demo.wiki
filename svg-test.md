@@ -1,1 +1,1 @@
-![image](graph.svg)
+![image](../graph.svg)
