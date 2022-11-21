@@ -1,1 +1,5 @@
 ![image](../blob/master/graph.svg?raw=true)
+![image](../graph.svg?raw=true)
+![image](./graph.svg?raw=true)
+![image](../graph.svg)
+![image](./graph.svg)
